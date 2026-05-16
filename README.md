@@ -8,11 +8,11 @@ A premium full-stack CRM dashboard built using the MERN stack with TypeScript, f
 
 ## Frontend
 
-https://gigflow-smart-leads-dashboard-at1q4g7lk.vercel.app/
+https://gigflow-smart-leads-dashboard-vfnzjhw1g.vercel.app
 
 ## Backend API
 
-https://gigflow-smart-leads-dashboard-ixf0.onrender.com/
+https://gigflow-smart-leads-dashboard-ixf0.onrender.com
 
 ---
 
